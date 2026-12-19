@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ironmile: Support</title>
+  <meta name="description" content="Help and contact for Ironmile, the iPhone app for lifting and running.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>Ironmile</h1>
+      <p>Lifting and running in one log.</p>
+    </div>
+  </header>
+  <nav><a href="index.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
+
+  <div class="card">
+    <h2 style="margin-top:0">Contact</h2>
+    <p>Questions, bugs or ideas? For a bug, include your iPhone model and what you were doing when it
+      happened.</p>
+    <p><a class="button email" data-u="cgartner99" data-d="gmail.com" href="#">Email support</a></p>
+  </div>
+
+  <h2>Common questions</h2>
+
+  <div class="card">
+    <strong>Where is my log saved?</strong>
+    <p class="muted">On your iPhone, with a daily backup to your own private iCloud (Settings › Your
+      data). You can also save a full backup file there and keep it wherever you like.</p>
+  </div>
+
+  <div class="card">
+    <strong>How do I move to a new phone?</strong>
+    <p class="muted">Sign in to the same Apple account and install Ironmile. Setup offers your newest
+      iCloud backup. Runs from Apple Health come back when you connect Health again. Restoring only
+      adds what's missing, so it never duplicates or deletes anything.</p>
+  </div>
+
+  <div class="card">
+    <strong>My older runs from Apple Health are missing.</strong>
+    <p class="muted">When iOS asks what to share, it offers the last 30 days or everything. To bring in
+      older runs, go to iOS Settings › Health › Data Access &amp; Devices › Ironmile and allow all
+      data. Runs from Garmin, Strava and other apps show up once they've synced to Apple Health.</p>
+  </div>
+
+  <div class="card">
+    <strong>How are suggested weights picked?</strong>
+    <p class="muted">From your recent sets. When you hit the reps you picked, the next workout goes up
+      one step, and it never jumps more than one step past your best. For a lift you haven't logged
+      yet, it starts from related lifts and your setup answers, so adjust the first set as needed.</p>
+  </div>
+
+  <div class="card">
+    <strong>My friend's workouts or challenge totals aren't updating.</strong>
+    <p class="muted">Both of you need to be signed in to iCloud. Ironmile syncs when it opens and on the
+      Friends tab. iOS can delay updates in the background, and doesn't deliver them if the app was
+      swiped closed.</p>
+  </div>
+
+  <div class="card">
+    <strong>Can I turn off the rest timer or its sound?</strong>
+    <p class="muted">Yes. The timer is in Settings › Training, and the alert and chime are in Settings ›
+      Notifications.</p>
+  </div>
+
+  <div class="card">
+    <strong>What do friends see?</strong>
+    <p class="muted">Your name and challenge totals. If you turn on sharing in Settings › Friends &amp;
+      privacy, they also see each workout's type, time, sets and new bests, and each run's distance and
+      time. Never routes, heart rate or bodyweight. See the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+
+  <footer>© 2026 Conner Gartner</footer>
+</main>
+  <script>
+    // The address is put together here so it never sits in the page as plain text.
+    document.querySelectorAll("a.email").forEach(function (a) {
+      a.href = "mailto:" + a.dataset.u + "@" + a.dataset.d + "?subject=Ironmile";
+    });
+  </script>
+</body>
+</html>

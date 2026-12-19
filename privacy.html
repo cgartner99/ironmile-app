@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ironmile: Privacy Policy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>Privacy Policy</h1>
+      <p>Ironmile · Last updated December 19, 2026</p>
+    </div>
+  </header>
+  <nav><a href="index.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
+
+  <p>Ironmile ("the app") is made by Conner Gartner. This policy explains what information the app
+    uses, where it's kept and who can see it.</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">The short version</h2>
+    <ul>
+      <li>The app has no accounts of its own and runs no servers of its own.</li>
+      <li>Your training log is stored on your iPhone, and in your own private iCloud if you keep
+        automatic backups on.</li>
+      <li>Apple Health data is only read, never changed, and never goes into iCloud backups.</li>
+      <li>Friends see only what you choose to share, and only the friends you approve.</li>
+      <li>No ads, no analytics, no tracking. We never see your data, and we don't sell it.</li>
+    </ul>
+  </div>
+
+  <h2>Information stored on your iPhone</h2>
+  <ul>
+    <li><strong>Your training log:</strong> workouts, sets, runs, gyms, programs, goals, badges and
+      settings. Deleting the app deletes them, unless you have a backup.</li>
+    <li><strong>Setup answers:</strong> your lifting experience and, if you enter them, bodyweight,
+      birth year and maximum heart rate. They're used to suggest weights and heart rate zones.</li>
+    <li><strong>Reminders:</strong> if you allow notifications, the app schedules workout reminders
+      and rest timer alerts on your iPhone. They're created by the app itself, not sent from a
+      server, and you can turn them off in the app's Settings or in iOS Settings.</li>
+  </ul>
+
+  <h2>Apple Health</h2>
+  <p>If you connect Apple Health, the app reads your running workouts, running distance, heart rate
+    and workout routes to show your runs, pace, splits, heart rate zones, records, badges and
+    running map. It never adds to or changes anything in Apple Health. You choose what it can read
+    when iOS asks, and you can change that any time in iOS Settings › Health › Data Access &amp; Devices.</p>
+  <ul>
+    <li>Health data stays on your iPhone. It is never used for advertising and is never sold.</li>
+    <li>Automatic iCloud backups leave out runs imported from Apple Health, heart rate, bodyweight,
+      birth year and maximum heart rate.</li>
+    <li>Routes and heart rate are never shared with friends.</li>
+    <li>If you share workouts with friends (see below), a run's distance and time, and its pace if
+      you turn that on, are sent to the friends you've approved. Running challenges send your
+      total miles or kilometres to the friend in that challenge.</li>
+  </ul>
+
+  <h2>iCloud backups</h2>
+  <p>Automatic backups are on by default and can be turned off in Settings › Your data. They're
+    saved in your own private iCloud account using Apple's CloudKit, one copy a day, keeping the
+    last seven. Only you can read them. Apple stores them under the
+    <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+  <p>A backup file you save yourself, or a spreadsheet you export, contains your whole log,
+    including Apple Health data. It goes wherever you choose to save or send it.</p>
+
+  <h2>Friends</h2>
+  <p>Friends and challenges use iCloud (CloudKit). Nothing is shared until you add a friend, and
+    each friend has to be approved by you or approve you.</p>
+  <ul>
+    <li><strong>Your friend link:</strong> anyone with your link can ask to be your friend. Requests
+      are encrypted so that only you can read them, and you decide whether to approve each one.</li>
+    <li><strong>What a friend sees:</strong> the name you choose, challenges you're both in and your
+      totals in them, and likes. If you turn on "Share my workouts", they also see each workout's
+      type, length, number of sets and new bests (and weights, if you turn that on), and each run's
+      distance and time (and pace, if you turn that on).</li>
+    <li><strong>What a friend never sees:</strong> your other friends, routes, heart rate,
+      bodyweight, notes or how a workout felt.</li>
+    <li><strong>Where it's kept:</strong> each friendship has its own shared space in the iCloud of
+      whoever asked to connect. Only the two of you can see it. Removing a friend deletes it for both
+      of you.</li>
+    <li><strong>Notifications:</strong> iCloud lets the app know when a friend sends a request, likes
+      a post or joins a challenge, so it can show a notification on your iPhone.</li>
+  </ul>
+
+  <h2>What we don't do</h2>
+  <ul>
+    <li>No advertising, analytics or crash-reporting services are built into the app.</li>
+    <li>The app doesn't track you across other apps or websites, and doesn't use the advertising
+      identifier.</li>
+    <li>We never receive your data, so we can't sell or share it.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The app isn't directed at children under 13, and we don't knowingly collect personal
+    information from them.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Delete the app to remove everything stored on your iPhone.</li>
+    <li>Turn off automatic backups in Settings › Your data. To delete backups already in iCloud, go
+      to iOS Settings › your name › iCloud › Manage Storage › Ironmile.</li>
+    <li>Turn workout sharing off, or remove a friend, at any time in the app.</li>
+    <li>Change or remove Apple Health access in iOS Settings › Health › Data Access &amp; Devices.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If the app starts using data differently, this page will be updated before that version is
+    released, and the date above will change.</p>
+
+  <h2>Contact</h2>
+  <p><a class="button email" data-u="cgartner99" data-d="gmail.com" href="#">Email us</a></p>
+
+  <footer>© 2026 Conner Gartner</footer>
+</main>
+  <script>
+    // The address is put together here so it never sits in the page as plain text.
+    document.querySelectorAll("a.email").forEach(function (a) {
+      a.href = "mailto:" + a.dataset.u + "@" + a.dataset.d + "?subject=Ironmile";
+    });
+  </script>
+</body>
+</html>
